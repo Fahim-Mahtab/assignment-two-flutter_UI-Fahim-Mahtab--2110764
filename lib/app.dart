@@ -9,6 +9,7 @@ class UiChallenge extends StatelessWidget {
     return MaterialApp(
       home: HomeScreen(),
       title: "Ui Challenge",
+      debugShowCheckedModeBanner: false,
     );
   }
 }
