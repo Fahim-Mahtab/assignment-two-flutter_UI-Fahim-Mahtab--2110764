@@ -1,9 +1,7 @@
 import 'package:flutter/material.dart';
 
-class CustomCard extends StatelessWidget {
-  const CustomCard({
-    super.key,
-  });
+class BalanceCard extends StatelessWidget {
+  const BalanceCard({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -15,10 +13,7 @@ class CustomCard extends StatelessWidget {
         gradient: const LinearGradient(
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
-          colors: [
-            Color(0xFF5B5CEB),
-            Color(0xFF4A3EE8),
-          ],
+          colors: [Color(0xFF5B5CEB), Color(0xFF4A3EE8)],
         ),
       ),
       child: Column(
@@ -31,7 +26,7 @@ class CustomCard extends StatelessWidget {
                   "Total Balance",
                   style: TextStyle(
                     color: Color(0xFFE4E6FF),
-                    fontSize: 18,
+                    fontSize: 16,
                     fontWeight: FontWeight.w400,
                   ),
                 ),
@@ -53,7 +48,7 @@ class CustomCard extends StatelessWidget {
                 TextSpan(
                   text: "\$8,945",
                   style: TextStyle(
-                    fontSize: 54,
+                    fontSize: 40,
                     fontWeight: FontWeight.bold,
                     color: Colors.white,
                   ),
@@ -71,30 +66,23 @@ class CustomCard extends StatelessWidget {
           ),
 
           const SizedBox(height: 28),
-          Divider(
-            color: Colors.white,
-          ),
+          Divider(color: Colors.white),
 
           const SizedBox(height: 18),
-
           Row(
             children: [
-
               RichText(
                 text: const TextSpan(
                   children: [
                     TextSpan(
                       text: "Savings: ",
-                      style: TextStyle(
-                        color: Color(0xFFE4E6FF),
-                        fontSize: 18,
-                      ),
+                      style: TextStyle(color: Color(0xFFE4E6FF), fontSize: 12),
                     ),
                     TextSpan(
                       text: "\$5,500",
                       style: TextStyle(
                         color: Colors.white,
-                        fontSize: 18,
+                        fontSize: 12,
                         fontWeight: FontWeight.bold,
                       ),
                     ),
@@ -106,10 +94,7 @@ class CustomCard extends StatelessWidget {
 
               const Text(
                 "Last 30 days:",
-                style: TextStyle(
-                  color: Color(0xFFE4E6FF),
-                  fontSize: 18,
-                ),
+                style: TextStyle(color: Color(0xFFE4E6FF), fontSize: 12),
               ),
 
               const SizedBox(width: 6),
@@ -118,18 +103,14 @@ class CustomCard extends StatelessWidget {
                 "+\$300",
                 style: TextStyle(
                   color: Colors.white,
-                  fontSize: 18,
+                  fontSize: 12,
                   fontWeight: FontWeight.bold,
                 ),
               ),
 
               const SizedBox(width: 6),
 
-              const Icon(
-                Icons.arrow_forward,
-                color: Colors.white,
-                size: 22,
-              ),
+              const Icon(Icons.arrow_forward, color: Colors.white, size: 16),
             ],
           ),
         ],

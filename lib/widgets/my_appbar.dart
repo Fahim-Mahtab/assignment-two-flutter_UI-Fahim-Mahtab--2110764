@@ -18,7 +18,7 @@ class MyAppBar extends StatelessWidget {
             radius: 22,
             backgroundColor: const Color(0xFF5B5CEB),
             child: const Text(
-              "S",
+              "F",
               style: TextStyle(
                 color: Colors.white,
                 fontWeight: FontWeight.bold,
@@ -43,7 +43,7 @@ class MyAppBar extends StatelessWidget {
                 ),
                 SizedBox(height: 2),
                 Text(
-                  "STUDENT NAME",
+                  "Fahim Mahtab",
                   style: TextStyle(
                     fontSize: 24,
                     color: Color(0xFF1F2937),
@@ -53,7 +53,6 @@ class MyAppBar extends StatelessWidget {
               ],
             ),
           ),
-
           Stack(
             clipBehavior: Clip.none,
             children: [
